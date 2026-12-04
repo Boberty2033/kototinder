@@ -48,8 +48,6 @@
 
 ## 4. Скриншоты приложения
 
-Скриншоты необходимо сохранить в папке `screenshots/` в корне проекта.
-
 ### Главный экран
 
 ![Главный экран](screenshots/home.png)
@@ -93,7 +91,7 @@
 ### Установка зависимостей
 
 ```bash
-fvm flutter pub get
+flutter pub get
 ```
 
 ### Настройка API
@@ -114,13 +112,13 @@ fvm flutter pub get
 ### Запуск приложения
 
 ```bash
-fvm flutter run --dart-define-from-file=config.json
+flutter run --dart-define-from-file=config.json
 ```
 
 ### Сборка APK
 
 ```bash
-fvm flutter build apk --release --dart-define-from-file=config.json
+flutter build apk --release --dart-define-from-file=config.json
 ```
 
 Готовый APK находится по адресу:
@@ -134,19 +132,19 @@ build/app/outputs/flutter-apk/app-release.apk
 Форматирование:
 
 ```bash
-fvm dart format lib/ test/
+dart format lib/ test/
 ```
 
 Статический анализ:
 
 ```bash
-fvm flutter analyze
+flutter analyze
 ```
 
 Запуск тестов:
 
 ```bash
-fvm flutter test
+flutter test
 ```
 
 ### Результаты проверок
